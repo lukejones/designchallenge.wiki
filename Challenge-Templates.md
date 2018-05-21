@@ -31,3 +31,20 @@ One paragraph to explain any limitations there might be on the project.
 A list of expectations for the project.
 
 *Example:* Good usability, consideration for first- and long-time users, appropriate aesthetics for demographic, tone, mobile/touch paradigms, and an insight into the process (e.g. sketches, brainstorms, notes, wireframes, assumptions, research).
+
+***
+
+# Example - Design Exercise - Lamp Product Page
+
+Anglepoise has decided it wants to create a more compelling way for people to view, understand, and purchase their popular 1227 lamps.
+
+Design a web-based product page or product list to encourage users to purchase the lamp. The description, price, and dimensions of the product should be highlighted, but think of compelling ways to get people to add the item to their basket.
+
+If you need to design a second screen to communicate your ideas, please do, but 2 screens maximum.
+
+## Please Prioritize
+
+* Good usability.
+* Consideration for first- and long-time users.
+* Appropriate aesthetics for the demographic, tone, mobile/touch paradigms, etc.
+* An insight into your process, including any sketches, brainstorms, notes, wireframes, and assumptions on the product.
