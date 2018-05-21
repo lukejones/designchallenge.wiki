@@ -34,7 +34,9 @@ A list of expectations for the project.
 
 ***
 
-# Example - Design Exercise - Lamp Product Page
+# Example
+
+## Lamp Product Page
 
 Anglepoise has decided it wants to create a more compelling way for people to view, understand, and purchase their popular 1227 lamps.
 
@@ -42,7 +44,7 @@ Design a web-based product page or product list to encourage users to purchase t
 
 If you need to design a second screen to communicate your ideas, please do, but 2 screens maximum.
 
-## Please Prioritize
+### Please Prioritize
 
 * Good usability.
 * Consideration for first- and long-time users.
