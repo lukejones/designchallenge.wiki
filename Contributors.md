@@ -8,6 +8,7 @@ Compiling a list of contributors.
 
 ## Design
 
+* Luke Jones - [Twitter](https://twitter.com/lukejones), [Portfolio](https://lukejones.me)
 * Damon Charles - [Twitter](https://twitter.com/CosmoCheese), [Portfolio](http://damoncharles.com)
 
 ## Writers
