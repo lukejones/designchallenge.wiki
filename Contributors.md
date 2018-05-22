@@ -1,4 +1,4 @@
-Compiling a list of contributors.
+These people have provided valuable help on this project, please follow them and support their work as much as possible.
 
 ## Front-end Development
 
