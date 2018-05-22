@@ -1,5 +1,7 @@
 To ensure consistency and quality across all design challenges on the website, every submitted and published challenge should follow the same template.
 
+Please ensure that all language in the challenges is gender-inclusive such them, they, and individuals. More examples of how to use gender-inclusive language are available at [The Writing Center](https://writingcenter.unc.edu/tips-and-tools/gender-inclusive-language/).
+
 # Template
 
 ## Title of Exercise
