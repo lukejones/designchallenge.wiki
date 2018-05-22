@@ -2,6 +2,8 @@ Compiling a list of contributors.
 
 ## Front-end Development
 
+* Matthew Morek - [Twitter](https://twitter.com/matthewmorek), [GitHub](https://github.com/matthewmorek)
+* Robb Owen - [Twitter](https://twitter.com/Robb0wen), [GitHub](https://github.com/Robb0wen)
 * David Darnes - [Twitter](https://twitter.com/DavidDarnes), [GitHub](https://github.com/daviddarnes)
 
 ## Design
