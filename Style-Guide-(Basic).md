@@ -1,4 +1,4 @@
-h2. Color
+## Color
 
 * `#272724` - Dark background
 * `#F8F8F3` - Light background
@@ -10,14 +10,14 @@ h2. Color
 * `#F1F3D8` - Text on dark backgrounds
 * `#6E6E6E` - Grey text for light backgrounds
 
-h2. Typography
+## Typography
 
 League Mono Light and League Mono SemiBold are used exclusively.
 
 * `League Mono SemiBold, monospace` - Headings & Links
 * `League Mono Light, monospace` - Everything Else
 
-h3. Styles
+### Styles
 
 * Heading 1 - `SemiBold, 32px, 32px line-height, 24px margin top & bottom`
 * Heading 2 - `SemiBold, 24px, 24px line-height, 24px margin top & bottom`
