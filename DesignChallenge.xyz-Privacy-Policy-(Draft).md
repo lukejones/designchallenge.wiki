@@ -1,4 +1,4 @@
-Above all else, this website is created to be open, honest, inclusive, and ethical, this includes how we treat your data. As such, we promise the following:
+Above all else, DesignChallenge.xyz is created to be open, honest, inclusive, and ethical, this includes how we treat your data. As such, we promise the following:
 
 * No tracking, logging, or cookies of any kind will be installed on DesignChallenge.xyz or child pages.
 * If you decide to sign up for email updates, we will only ever send you announcements about this website and not sell, lease, give away, or use your data except for DesignChallenge.xyz.
